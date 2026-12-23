@@ -2,759 +2,738 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月5日当周ADP就业人数周度变动(万人)\n------------------\n前值: 0.125\n预测: --\n公布: --
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月24日大豆出口检验量(吨)\n------------------\n前值: 1161695\n预测: --\n公布: --
 DURATION:PT15M
-DTSTART:20261222T131500Z
-SUMMARY:📊[美国至12月5日当周ADP就业人数周度变动(万人)] 数据发布
-UID:125a2017-44e7-469a-bde1-ecc282bb369f@125a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度豆粕出口净销售量(吨)\n------------------\n前值: 298100\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月17日2026/2027市场年度豆粕出口净销售量(吨)] 数据发布
-UID:59395c5d-5201-49ed-ba5e-88fc17e2f4ca@5939.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T090000Z
-SUMMARY:📊[英国至12月28日LME铝合金库存变化值(吨)] 数据发布
-UID:aa0a6780-93bc-4e83-90ed-0c5e1e66e009@aa0a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API投产原油量(万桶/日)\n------------------\n前值: -6.7\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API投产原油量(万桶/日)] 数据发布
-UID:5a2e57fe-70ec-4896-9ff0-5f46fd6b04cd@5a2e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国第三季度实际GDP年化季率终值\n------------------\n前值: 4.30%\n预测: 4.30%\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国第三季度实际GDP年化季率终值] 数据发布
-UID:295400ce-258b-4d48-8193-9d8e60c436b6@2954.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA新配方汽油库存(万桶)\n------------------\n前值: 0.1\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA新配方汽油库存(万桶)] 数据发布
-UID:3da063ee-af19-46d1-9b24-fa705e6a374e@3da0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME铝合金库存变化值(吨)\n------------------\n前值: 0\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME铝合金库存变化值(吨)] 数据发布
-UID:70c24fa0-c91b-4db7-bb87-cf14e3d3080a@70c2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME锌库存变化值(吨)\n------------------\n前值: -375\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME锌库存变化值(吨)] 数据发布
-UID:61772bae-7b71-452f-b051-d22c471cf9a6@6177.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA原油产量引伸需求数据(万桶/日)\n------------------\n前值: 1999.8\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA原油产量引伸需求数据(万桶/日)] 数据发布
-UID:883a097a-dbe0-49e2-addf-6fb524cb03de@883a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME锌库存变化值(吨)] 数据发布
-UID:ddc807eb-bc60-4e73-82a2-589d0a8deb69@ddc8.org
+DTSTART:20261228T160000Z
+SUMMARY:📊[美国至12月24日大豆出口检验量(吨)] 数据发布
+UID:ad52c865-09c2-43c1-b993-5d0b5b997c88@ad52.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA成品油进口(万桶/日)\n------------------\n前值: -19.5\n预测: --\n公布: --
 DURATION:PT15M
 DTSTART:20261223T153000Z
 SUMMARY:📊[美国至12月18日当周EIA成品油进口(万桶/日)] 数据发布
-UID:faaa7d70-6a3b-44d6-bfdc-cba286a5eafc@faaa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME铅库存变化值(吨)] 数据发布
-UID:babdf8e6-5cd3-43f4-895b-3132c4827aec@babd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 21:15\n事件: 21:15
-DURATION:PT30M
-DTSTART:20261222T131500Z
-SUMMARY:📢[] 21:15
-UID:b2125c4b-92ea-483e-ac04-f2702c6a751f@b212.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: 新加坡\n时间: 16:00\n事件: ESG新加坡周度燃料油库存
-DURATION:PT30M
-DTSTART:20261224T080000Z
-SUMMARY:📢[新加坡] ESG新加坡周度燃料油库存
-UID:bf9a5bdf-23dc-4e1d-9279-c7fa688d1bf9@bf9a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA投产原油量(万桶/日)\n------------------\n前值: -27.2\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA投产原油量(万桶/日)] 数据发布
-UID:31408649-8af0-4317-a818-e9093eb595e3@3140.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA战略石油储备库存(万桶)\n------------------\n前值: -396.4\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA战略石油储备库存(万桶)] 数据发布
-UID:19382a01-98b7-42ce-a061-797dddc3a852@1938.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 02:00\n事件: 02:00
-DURATION:PT30M
-DTSTART:20261223T180000Z
-SUMMARY:📢[] 02:00
-UID:0bcb2822-ad2e-4483-a4e1-4bc426377e3a@0bcb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA精炼油库存(万桶)\n------------------\n前值: 63.7\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA精炼油库存(万桶)] 数据发布
-UID:a301cd39-eb68-4aad-b2f5-048f35c1e763@a301.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API成品油进口(万桶/日)\n------------------\n前值: -34.1\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API成品油进口(万桶/日)] 数据发布
-UID:b0394f24-ba8e-43e3-82a9-7c838edbe5c4@b039.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA原油库存(万桶)\n------------------\n前值: -207.4\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA原油库存(万桶)] 数据发布
-UID:ff4d8295-6319-4a1e-bfee-f092e41d45dc@ff4d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API原油进口(万桶)\n------------------\n前值: -98\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API原油进口(万桶)] 数据发布
-UID:8760da45-5f6e-490c-a929-c66effe5bd59@8760.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度棉花出口净销售量(包)\n------------------\n前值: 74800\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月17日2026/2027市场年度棉花出口净销售量(包)] 数据发布
-UID:78362e63-0a3c-4c95-839f-03bdbd7869b6@7836.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
-DURATION:PT30M
-DTSTART:20261225T090000Z
-SUMMARY:📢[] 17:00
-UID:ad945404-5d93-44e6-bb81-b576f564b7a9@ad94.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME铝库存变化值(吨)\n------------------\n前值: 350\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME铝库存变化值(吨)] 数据发布
-UID:e30ddb5b-c2ad-49b2-bd17-463396f672f3@e30d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA原油进口(万桶)\n------------------\n前值: -169\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA原油进口(万桶)] 数据发布
-UID:dc8cbfd0-3545-4369-9fa7-031bed257efb@dc8c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME锡库存变化值(吨)\n------------------\n前值: -50\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME锡库存变化值(吨)] 数据发布
-UID:581c1a0b-b494-465e-88c7-b4dec9fd735c@581c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
-DURATION:PT30M
-DTSTART:20261224T090000Z
-SUMMARY:📢[] 17:00
-UID:7e5b6211-61fe-45c8-9c15-555103f58b67@7e5b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度小麦出口净销售量(吨)\n------------------\n前值: 493900\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月17日2026/2027市场年度小麦出口净销售量(吨)] 数据发布
-UID:eea2f52e-ec5e-4240-a4ac-b89c45575457@eea2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 中国11月今年迄今规模以上工业企业利润年率\n------------------\n前值: 16.00%\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261227T013000Z
-SUMMARY:📊[中国11月今年迄今规模以上工业企业利润年率] 数据发布
-UID:79a897a9-d81b-4935-abe6-0c40001bb499@79a8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME镍库存变化值(吨)] 数据发布
-UID:46ea5de2-0e89-4b7a-a759-949ba5bc1d17@46ea.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T090000Z
-SUMMARY:📊[英国至12月28日LME锌库存变化值(吨)] 数据发布
-UID:b78268e7-ad27-438c-b7d9-046f289bc2d1@b782.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 01:00\n事件: 01:00
-DURATION:PT30M
-DTSTART:20261223T170000Z
-SUMMARY:📢[] 01:00
-UID:7edfb1a0-a205-43c3-996b-ccae9b5022bb@7edf.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME铝合金库存变化值(吨)] 数据发布
-UID:88555735-ddc2-44a9-94e3-d47a9a794888@8855.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日大豆出口检验量(吨)\n------------------\n前值: 1265376\n预测: --\n公布: 1161695
-DURATION:PT15M
-DTSTART:20261221T160000Z
-SUMMARY:📊[美国至12月17日大豆出口检验量(吨)] 数据发布
-UID:973af74c-8372-46bf-b6e2-b7e4afdc3657@973a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 中国11月规模以上工业企业利润年率\n------------------\n前值: 20.10%\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261227T013000Z
-SUMMARY:📊[中国11月规模以上工业企业利润年率] 数据发布
-UID:5d786f22-093b-41ed-aff8-146399c0b5b3@5d78.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月19日当周初请失业金人数(万人)\n------------------\n前值: 18.1\n预测: 19\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月19日当周初请失业金人数(万人)] 数据发布
-UID:906443a3-38b5-47d5-badb-7b1866df402f@9064.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月25日当周石油钻井总数(口)\n------------------\n前值: 476\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T180000Z
-SUMMARY:📊[美国至12月25日当周石油钻井总数(口)] 数据发布
-UID:f07052df-fbfa-4885-97a8-88aea9c02db4@f070.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME铜库存变化值(吨)] 数据发布
-UID:ec1e3524-f4e5-40b6-8fe9-3c1f5c66acf8@ec1e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA俄克拉荷马州库欣原油库存(万桶)\n------------------\n前值: -25.7\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA俄克拉荷马州库欣原油库存(万桶)] 数据发布
-UID:b3b74e26-5bc4-47aa-84e3-862f5190572f@b3b7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME锌库存变化值(吨)] 数据发布
-UID:48e33ac3-7446-4ff3-8cc2-da1b378c919b@48e3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME铝合金库存变化值(吨)] 数据发布
-UID:95f006ec-c487-4c41-91de-470e107a4620@95f0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 新加坡至12月23日当周轻质馏分油库存(万桶)\n------------------\n前值: 1207.9\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T080000Z
-SUMMARY:📊[新加坡至12月23日当周轻质馏分油库存(万桶)] 数据发布
-UID:243a9e31-d796-4d7c-838f-eab600ff020a@243a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: 中国\n时间: 09:20\n事件: 今日有4000亿元1年期中期借贷便利（MLF）到期。
-DURATION:PT30M
-DTSTART:20261225T012000Z
-SUMMARY:📢[中国] 今日有4000亿元1年期中期借贷便利（MLF）到期。
-UID:357dd5bb-50f8-4d39-b433-427593c719a5@357d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME锡库存变化值(吨)] 数据发布
-UID:2233b9e8-a500-4083-8c55-05996488e6dc@2233.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API原油库存(万桶)\n------------------\n前值: -143.2\n预测: -26\n公布: --
-DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API原油库存(万桶)] 数据发布
-UID:04a6aedb-e206-4bc2-bc73-f7a5689d3dc0@04a6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA汽油库存(万桶)\n------------------\n前值: 310.9\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA汽油库存(万桶)] 数据发布
-UID:744e3994-08d6-4310-8611-2d41d91fb1c2@744e.org
+UID:805bcc5d-670d-434a-8a7d-52a1965ee8f5@805b.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【财经大事】\n国家: 中国\n时间: 09:20\n事件: 今日有2470亿元隔夜逆回购到期。
 DURATION:PT30M
 DTSTART:20261223T012000Z
 SUMMARY:📢[中国] 今日有2470亿元隔夜逆回购到期。
-UID:496ad655-1698-4303-b575-34a8159e82fb@496a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME铜库存变化值(吨)\n------------------\n前值: 4375\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME铜库存变化值(吨)] 数据发布
-UID:600d4f40-62e2-4cde-b9e6-cdc49a6f40de@600d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME铅库存变化值(吨)] 数据发布
-UID:7eb59290-254b-417d-aa63-da7967481f0a@7eb5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月25日当周天然气钻井总数(口)\n------------------\n前值: 126\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T180000Z
-SUMMARY:📊[美国至12月25日当周天然气钻井总数(口)] 数据发布
-UID:14c73d66-a93b-4879-ad06-4688f308584b@14c7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME镍库存变化值(吨)] 数据发布
-UID:9277c72c-b56a-44c8-a242-a8c0c1492372@9277.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T090000Z
-SUMMARY:📊[英国至12月28日LME镍库存变化值(吨)] 数据发布
-UID:9614724b-9364-4db1-9faa-e04cd431ecd0@9614.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME镍库存变化值(吨)] 数据发布
-UID:0c2df24c-b525-43b9-91c4-bff1a07747a2@0c2d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T090000Z
-SUMMARY:📊[英国至12月28日LME锡库存变化值(吨)] 数据发布
-UID:429d9ec1-f0aa-4b0b-8156-50a06c47ecb4@429d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 中国至12月28日钢银电商全国城市总库存量(万吨)\n------------------\n前值: 736.16\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261227T230000Z
-SUMMARY:📊[中国至12月28日钢银电商全国城市总库存量(万吨)] 数据发布
-UID:ba682d64-f826-4e66-a38e-44ced82f09a6@ba68.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME铝库存变化值(吨)] 数据发布
-UID:8e19e29b-6cdd-4814-aa6a-8fb692e59068@8e19.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: 美国\n时间: 04:30\n事件: CFTC公布半周度持仓报告。
-DURATION:PT30M
-DTSTART:20261223T203000Z
-SUMMARY:📢[美国] CFTC公布半周度持仓报告。
-UID:f6534976-1b20-4626-b5b6-60a4a3e08332@f653.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
-DURATION:PT30M
-DTSTART:20261228T090000Z
-SUMMARY:📢[] 17:00
-UID:97772778-6c64-4199-8f27-8779e6115cfe@9777.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 新加坡至12月23日当周中质馏分油库存(万桶)\n------------------\n前值: 889.7\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T080000Z
-SUMMARY:📊[新加坡至12月23日当周中质馏分油库存(万桶)] 数据发布
-UID:39ddd9dc-4946-414c-85be-8b8136a17774@39dd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: 中国\n时间: 09:20\n事件: 今日有3960亿元隔夜逆回购到期。
-DURATION:PT30M
-DTSTART:20261222T012000Z
-SUMMARY:📢[中国] 今日有3960亿元隔夜逆回购到期。
-UID:b049b7f4-8a06-4fa3-a78c-e8543ee3ffa3@b049.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 09:30\n事件: 09:30
-DURATION:PT30M
-DTSTART:20261227T013000Z
-SUMMARY:📢[] 09:30
-UID:765a3686-0105-42e3-beba-49774153e2c0@765a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA精炼油产量(万桶/日)\n------------------\n前值: 2.4\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA精炼油产量(万桶/日)] 数据发布
-UID:6251edca-ba8d-42b9-9734-e1f8f303be73@6251.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国第三季度实际个人消费支出季率终值\n------------------\n前值: 4.2%\n预测: 4%\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国第三季度实际个人消费支出季率终值] 数据发布
-UID:69e3f9fe-1b15-4724-a47e-86665fc34fef@69e3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME铜库存变化值(吨)] 数据发布
-UID:c3f843f2-cdd6-4e0c-99b9-3d42002ad312@c3f8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME铝库存变化值(吨)] 数据发布
-UID:f9d86346-c4fb-400f-aff7-25cb15079c3a@f9d8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA取暖油库存(万桶)\n------------------\n前值: 15.9\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA取暖油库存(万桶)] 数据发布
-UID:d966d792-423b-4ac0-bbec-5ff64eb69526@d966.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: 巴西\n时间: 20:00\n事件: Coanb巴西甘蔗产量调查
-DURATION:PT30M
-DTSTART:20261222T120000Z
-SUMMARY:📢[巴西] Coanb巴西甘蔗产量调查
-UID:d543aa8b-7ec1-4e66-9698-4ac266e1e535@d543.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日玉米出口检验量(吨)\n------------------\n前值: 1078934\n预测: --\n公布: 984184
-DURATION:PT15M
-DTSTART:20261221T160000Z
-SUMMARY:📊[美国至12月17日玉米出口检验量(吨)] 数据发布
-UID:4a09922a-f2b5-4e27-92cd-91ab903677d6@4a09.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME镍库存变化值(吨)\n------------------\n前值: -6192\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME镍库存变化值(吨)] 数据发布
-UID:e8791b96-571f-4916-9d58-03263e0ceda1@e879.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T090000Z
-SUMMARY:📊[英国至12月28日LME铜库存变化值(吨)] 数据发布
-UID:7bf1477f-e130-44b7-bc28-35fe514a6053@7bf1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T090000Z
-SUMMARY:📊[英国至12月28日LME铝库存变化值(吨)] 数据发布
-UID:bea75f2e-0f12-4b64-91c8-1372a3607482@bea7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 新加坡至12月23日当周燃料油库存(万桶)\n------------------\n前值: 2203.6\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T080000Z
-SUMMARY:📊[新加坡至12月23日当周燃料油库存(万桶)] 数据发布
-UID:76ce2900-2a7d-41f4-846d-85f7c1b29338@76ce.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国11月核心PCE物价指数年率\n------------------\n前值: 3.30%\n预测: 3.4%\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国11月核心PCE物价指数年率] 数据发布
-UID:4a90df7a-c057-4723-bbac-7f031d63dcad@4a90.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261225T090000Z
-SUMMARY:📊[英国至12月25日LME铝库存变化值(吨)] 数据发布
-UID:2088ead4-5cef-4a95-8d50-d9f1a7f47f8e@2088.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME锌库存变化值(吨)] 数据发布
-UID:e90c066e-3da3-4d03-aa60-0600f0c18bcc@e90c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA精炼厂设备利用率\n------------------\n前值: 96.9%\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA精炼厂设备利用率] 数据发布
-UID:4ac27fb1-2154-4ffb-ae9f-0dd7c0b021a7@4ac2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
-DURATION:PT30M
-DTSTART:20261222T090000Z
-SUMMARY:📢[] 17:00
-UID:194d6600-785e-49c1-8ef8-fd95a065c1e5@194d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月25日当周总钻井总数(口)\n------------------\n前值: 612\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T180000Z
-SUMMARY:📊[美国至12月25日当周总钻井总数(口)] 数据发布
-UID:181b004b-a029-432e-a484-50100c6b95cc@181b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国12月达拉斯联储商业活动指数\n------------------\n前值: 6.8\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261228T153000Z
-SUMMARY:📊[美国12月达拉斯联储商业活动指数] 数据发布
-UID:34e420b4-66b5-40c7-b111-66e212969419@34e4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA汽油产量(万桶/日)\n------------------\n前值: -2.2\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA汽油产量(万桶/日)] 数据发布
-UID:ff6b34cc-9ebd-44f9-8f61-19359684b734@ff6b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API库欣原油库存(万桶)\n------------------\n前值: -69.5\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API库欣原油库存(万桶)] 数据发布
-UID:bde37dcd-10a4-4589-8e0a-ef1179dfdf87@bde3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度豆油出口净销售量(吨)\n------------------\n前值: -900\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月17日2026/2027市场年度豆油出口净销售量(吨)] 数据发布
-UID:c9611191-25f3-4551-b84f-09a9a3edbe20@c961.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 21:30\n事件: 21:30
-DURATION:PT30M
-DTSTART:20261223T133000Z
-SUMMARY:📢[] 21:30
-UID:100853b5-50cb-4e98-808e-dacb46ea710a@1008.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月22日LME铅库存变化值(吨)\n------------------\n前值: -2075\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261222T090000Z
-SUMMARY:📊[英国至12月22日LME铅库存变化值(吨)] 数据发布
-UID:7f4fef98-b4df-4354-bd5f-8bb304b256bf@7f4f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API汽油库存(万桶)\n------------------\n前值: 49.5\n预测: 181\n公布: --
-DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API汽油库存(万桶)] 数据发布
-UID:ecf4c83a-ffd9-43f7-90f7-3118f9467373@ecf4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 07:00\n事件: 07:00
-DURATION:PT30M
-DTSTART:20261227T230000Z
-SUMMARY:📢[] 07:00
-UID:6ae04209-7962-45c6-8ae6-5243c37c656b@6ae0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
-DURATION:PT30M
-DTSTART:20261223T090000Z
-SUMMARY:📢[] 17:00
-UID:c5d2d5ef-2588-41c4-9d9f-fb65403b65d2@c5d2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度大豆出口净销售量(吨)\n------------------\n前值: 1026500\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月17日2026/2027市场年度大豆出口净销售量(吨)] 数据发布
-UID:d4c9af9a-60c9-4c5b-b538-88579bb39538@d4c9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME锡库存变化值(吨)] 数据发布
-UID:435012e0-0661-46e0-8e54-b758a7daef79@4350.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME铝合金库存变化值(吨)] 数据发布
-UID:8697d24b-86c9-4a67-9325-8af5cbd9bd32@8697.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T090000Z
-SUMMARY:📊[英国至12月23日LME锡库存变化值(吨)] 数据发布
-UID:baf3c8f9-d4c7-4a95-8f3c-2a70717ddde8@baf3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME铅库存变化值(吨)] 数据发布
-UID:cc5cc9de-45a6-4c1c-9129-73c1c0a62543@cc5c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)\n------------------\n前值: 556\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T153000Z
-SUMMARY:📊[美国至12月18日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)] 数据发布
-UID:1364eefd-1a61-47e0-96dd-c305929dcdd0@1364.org
+UID:54496441-3410-42a7-9c7b-65ae33dc2d81@5449.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA车用汽油总产量引伸需求数据(万桶/日)\n------------------\n前值: 938.49\n预测: --\n公布: --
 DURATION:PT15M
 DTSTART:20261223T153000Z
 SUMMARY:📊[美国至12月18日当周EIA车用汽油总产量引伸需求数据(万桶/日)] 数据发布
-UID:55ff32f2-edb3-44b0-a1c6-122a3889a02e@55ff.org
+UID:af32de0a-2c24-4d9f-89a0-aeb74fe92813@af32.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度玉米出口净销售量(吨)\n------------------\n前值: 1020500\n预测: --\n公布: --
-DURATION:PT15M
-DTSTART:20261223T133000Z
-SUMMARY:📊[美国至12月17日2026/2027市场年度玉米出口净销售量(吨)] 数据发布
-UID:c35e903b-6902-4b49-9b58-8fce8d45ffea@c35e.org
+DESCRIPTION:【财经大事】\n国家: \n时间: 07:00\n事件: 07:00
+DURATION:PT30M
+DTSTART:20261227T230000Z
+SUMMARY:📢[] 07:00
+UID:b5864f84-eb0f-4d58-a895-67be3c6b9f50@b586.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国11月核心PCE物价指数月率\n------------------\n前值: 0.30%\n预测: 0.20%\n公布: --
 DURATION:PT15M
 DTSTART:20261223T133000Z
 SUMMARY:📊[美国11月核心PCE物价指数月率] 数据发布
-UID:2700637e-0425-4b88-b029-b6507dea3468@2700.org
+UID:c379aff9-2ad1-42a7-98b4-aa5b60f62427@c379.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME铝库存变化值(吨)] 数据发布
+UID:6b0e88e2-4a99-43fd-bc80-2f4fa89694cf@6b0e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月24日玉米出口检验量(吨)\n------------------\n前值: 984184\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T160000Z
+SUMMARY:📊[美国至12月24日玉米出口检验量(吨)] 数据发布
+UID:7ba48f8c-35f4-4ebb-88d5-beed7c5ef204@7ba4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA汽油产量(万桶/日)\n------------------\n前值: -2.2\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA汽油产量(万桶/日)] 数据发布
+UID:bacd23f2-bd7a-4163-a27b-60540a77b1dc@bacd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国第三季度实际GDP年化季率终值\n------------------\n前值: 4.30%\n预测: 4.30%\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国第三季度实际GDP年化季率终值] 数据发布
+UID:246107ba-c297-49c7-9f09-cf85d0b87cec@2461.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA投产原油量(万桶/日)\n------------------\n前值: -27.2\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA投产原油量(万桶/日)] 数据发布
+UID:a5ea3d43-a9cf-4429-b80d-9bd51e9a141f@a5ea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 新加坡至12月23日当周燃料油库存(万桶)\n------------------\n前值: 2203.6\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T080000Z
+SUMMARY:📊[新加坡至12月23日当周燃料油库存(万桶)] 数据发布
+UID:8e4e2c63-66b8-4e5c-8d17-89b378fa4459@8e4e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T090000Z
+SUMMARY:📊[英国至12月28日LME铜库存变化值(吨)] 数据发布
+UID:89fb6f16-82a7-4a29-b5e9-4b7a80567108@89fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铅库存变化值(吨)\n------------------\n前值: -1875\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME铅库存变化值(吨)] 数据发布
+UID:80c37008-90d8-4859-98c7-787781f0e923@80c3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T090000Z
+SUMMARY:📊[英国至12月28日LME锌库存变化值(吨)] 数据发布
+UID:147db629-713d-4d4d-88ab-1567e6a7d007@147d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
+DURATION:PT30M
+DTSTART:20261229T090000Z
+SUMMARY:📢[] 17:00
+UID:2e688aa6-0f35-4ff7-af4d-f44a6634fe11@2e68.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA天然气库存(亿立方英尺)\n------------------\n前值: -550\n预测: -1020\n公布: --
+DURATION:PT15M
+DTSTART:20261223T170000Z
+SUMMARY:📊[美国至12月18日当周EIA天然气库存(亿立方英尺)] 数据发布
+UID:59de6fed-9831-494f-978f-0f7f957fcf1b@59de.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度豆粕出口净销售量(吨)\n------------------\n前值: 298100\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月17日2026/2027市场年度豆粕出口净销售量(吨)] 数据发布
+UID:9251717d-3b39-4bda-9152-6cc0f779e396@9251.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
 DURATION:PT15M
 DTSTART:20261224T090000Z
-SUMMARY:📊[英国至12月24日LME铜库存变化值(吨)] 数据发布
-UID:1bbd2ced-f6ad-4e66-ac82-9f5cea3311c5@1bbd.org
+SUMMARY:📊[英国至12月24日LME锡库存变化值(吨)] 数据发布
+UID:91ad7d26-630e-46f5-83c7-535179b2eff3@91ad.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月25日当周总钻井总数(口)\n------------------\n前值: 612\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T180000Z
+SUMMARY:📊[美国至12月25日当周总钻井总数(口)] 数据发布
+UID:ef6ce0a2-9cc6-4c0f-b7ba-f1ac2e732d61@ef6c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: 新加坡\n时间: 16:00\n事件: ESG新加坡周度燃料油库存
+DURATION:PT30M
+DTSTART:20261224T080000Z
+SUMMARY:📢[新加坡] ESG新加坡周度燃料油库存
+UID:0a701f01-abd8-4f8e-b122-d99c87ac5041@0a70.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME铅库存变化值(吨)] 数据发布
+UID:891cf936-0cf6-491e-b450-af930fbba4c3@891c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API取暖油库存(万桶)\n------------------\n前值: 39.8\n预测: --\n公布: 22.3
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API取暖油库存(万桶)] 数据发布
+UID:4a5b5b74-565d-48b2-abf6-398c0486f63f@4a5b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 中国11月规模以上工业企业利润年率\n------------------\n前值: 20.10%\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261227T013000Z
+SUMMARY:📊[中国11月规模以上工业企业利润年率] 数据发布
+UID:acfc0961-83a5-4619-ad8f-f85139735e89@acfc.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国第三季度核心PCE物价指数年化季率终值\n------------------\n前值: 2.50%\n预测: 2.50%\n公布: --
 DURATION:PT15M
 DTSTART:20261223T133000Z
 SUMMARY:📊[美国第三季度核心PCE物价指数年化季率终值] 数据发布
-UID:e33cb180-89cd-4003-a4e0-90b7a2cebf82@e33c.org
+UID:66bc359c-adce-4344-a26c-bc4fbcb7e0dd@66bc.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API取暖油库存(万桶)\n------------------\n前值: 39.8\n预测: --\n公布: --
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度豆油出口净销售量(吨)\n------------------\n前值: -900\n预测: --\n公布: --
 DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API取暖油库存(万桶)] 数据发布
-UID:282b1464-eb53-409a-8a1a-d7a939646911@282b.org
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月17日2026/2027市场年度豆油出口净销售量(吨)] 数据发布
+UID:29b681a7-245a-42a6-8b98-149d0bd05ec2@29b6.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日小麦出口检验量(吨)\n------------------\n前值: 395027\n预测: --\n公布: 431977
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月25日当周天然气钻井总数(口)\n------------------\n前值: 126\n预测: --\n公布: --
 DURATION:PT15M
-DTSTART:20261221T160000Z
-SUMMARY:📊[美国至12月17日小麦出口检验量(吨)] 数据发布
-UID:0f4ce4c2-70c8-42af-aa7b-93ee25769749@0f4c.org
+DTSTART:20261223T180000Z
+SUMMARY:📊[美国至12月25日当周天然气钻井总数(口)] 数据发布
+UID:ae294a97-8afd-4e48-8566-aad34df5a4df@ae29.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 00:00\n事件: 00:00
-DURATION:PT30M
-DTSTART:20261221T160000Z
-SUMMARY:📢[] 00:00
-UID:1f90cfc5-55f7-406d-9963-9ea206e17fe6@1f90.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 23:30\n事件: 23:30
-DURATION:PT30M
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA取暖油库存(万桶)\n------------------\n前值: 15.9\n预测: --\n公布: --
+DURATION:PT15M
 DTSTART:20261223T153000Z
-SUMMARY:📢[] 23:30
-UID:d910d9be-809c-424e-b579-5b8b14734990@d910.org
+SUMMARY:📊[美国至12月18日当周EIA取暖油库存(万桶)] 数据发布
+UID:63f671bf-908d-4b4c-9d1a-a3cddd645ff7@63f6.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 23:30\n事件: 23:30
+DESCRIPTION:【财经大事】\n国家: \n时间: 21:30\n事件: 21:30
 DURATION:PT30M
-DTSTART:20261228T153000Z
-SUMMARY:📢[] 23:30
-UID:dab2b4b7-80f5-4030-bf13-c123cc3f796a@dab2.org
+DTSTART:20261223T133000Z
+SUMMARY:📢[] 21:30
+UID:4e4b5b9e-c1c5-4b30-98fc-3bdc318a0297@4e4b.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 05:30\n事件: 05:30
-DURATION:PT30M
-DTSTART:20261222T213000Z
-SUMMARY:📢[] 05:30
-UID:acf78cab-60c3-40de-bc6d-d96e46462eee@acf7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API精炼油库存(万桶)\n------------------\n前值: 25.5\n预测: 62\n公布: --
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 新加坡至12月23日当周轻质馏分油库存(万桶)\n------------------\n前值: 1207.9\n预测: --\n公布: --
 DURATION:PT15M
-DTSTART:20261222T213000Z
-SUMMARY:📊[美国至12月18日当周API精炼油库存(万桶)] 数据发布
-UID:d5611ee2-2632-4cae-9579-365b46344838@d561.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:【财经大事】\n国家: \n时间: 16:00\n事件: 16:00
-DURATION:PT30M
 DTSTART:20261224T080000Z
-SUMMARY:📢[] 16:00
-UID:ec27e642-7e3f-499a-8b88-a17cf034a8a4@ec27.org
+SUMMARY:📊[新加坡至12月23日当周轻质馏分油库存(万桶)] 数据发布
+UID:00ab0aaa-7ffe-4f4f-99af-0a3db94499b8@00ab.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA天然气库存(亿立方英尺)\n------------------\n前值: -550\n预测: -420\n公布: --
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA汽油库存(万桶)\n------------------\n前值: 310.9\n预测: 192.4\n公布: --
 DURATION:PT15M
-DTSTART:20261223T170000Z
-SUMMARY:📊[美国至12月18日当周EIA天然气库存(亿立方英尺)] 数据发布
-UID:2fdd2475-b3b2-4c68-8ab1-f1b55d883abc@2fdd.org
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA汽油库存(万桶)] 数据发布
+UID:7639471d-7cf0-46cf-86f4-290734fbacb7@7639.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
 DURATION:PT15M
 DTSTART:20261228T090000Z
 SUMMARY:📊[英国至12月28日LME铅库存变化值(吨)] 数据发布
-UID:8bd5be6d-13bb-41fe-9fd3-1e9ff14a7546@8bd5.org
+UID:dd6353f8-f44e-4567-8432-9c6fcc5d557e@dd63.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月25日当周石油钻井总数(口)\n------------------\n前值: 476\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T180000Z
+SUMMARY:📊[美国至12月25日当周石油钻井总数(口)] 数据发布
+UID:404e6928-a4a0-4e8e-bb1e-c6b629984604@404e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA精炼油库存(万桶)\n------------------\n前值: 63.7\n预测: 110.8\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA精炼油库存(万桶)] 数据发布
+UID:175e5be7-969b-4a56-87dc-18ce99478ccc@175e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME锌库存变化值(吨)\n------------------\n前值: -2250\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME锌库存变化值(吨)] 数据发布
+UID:e3016ab3-fce7-4647-b200-0946285fefbc@e301.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T090000Z
+SUMMARY:📊[英国至12月28日LME铝合金库存变化值(吨)] 数据发布
+UID:db588364-508b-46a0-b465-06bb65271bd9@db58.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API精炼油库存(万桶)\n------------------\n前值: 25.5\n预测: 62\n公布: 379.8
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API精炼油库存(万桶)] 数据发布
+UID:f9b0d73a-d766-4081-a8e7-b6864d99389f@f9b0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 00:00\n事件: 00:00
+DURATION:PT30M
+DTSTART:20261228T160000Z
+SUMMARY:📢[] 00:00
+UID:00d8c256-8034-41fb-bfac-896096dca0a7@00d8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA原油进口(万桶)\n------------------\n前值: -169\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA原油进口(万桶)] 数据发布
+UID:6538bc31-778c-478d-8e2f-6c9c426b54ca@6538.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T090000Z
+SUMMARY:📊[英国至12月24日LME铅库存变化值(吨)] 数据发布
+UID:19f81dd3-f051-4e50-a36b-a32e004c5dbc@19f8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API库欣原油库存(万桶)\n------------------\n前值: -69.5\n预测: --\n公布: 173.4
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API库欣原油库存(万桶)] 数据发布
+UID:6cc26de2-29d4-4780-9713-a281290c460c@6cc2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA原油库存(万桶)\n------------------\n前值: -207.4\n预测: -76.4\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA原油库存(万桶)] 数据发布
+UID:5ab7b9f9-9607-4508-b2e1-1d0e65a9c4e7@5ab7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API原油进口(万桶)\n------------------\n前值: -98\n预测: --\n公布: 55.6
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API原油进口(万桶)] 数据发布
+UID:9dcf21a9-1a5e-4daa-9089-efc307fc7305@9dcf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T090000Z
+SUMMARY:📊[英国至12月24日LME镍库存变化值(吨)] 数据发布
+UID:6a377c15-3602-4d3a-925a-3f8e4bd60413@6a37.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API汽油库存(万桶)\n------------------\n前值: 49.5\n预测: 181\n公布: 405.6
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API汽油库存(万桶)] 数据发布
+UID:945b175e-dd98-40da-acfa-225a2476ff28@945b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA俄克拉荷马州库欣原油库存(万桶)\n------------------\n前值: -25.7\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA俄克拉荷马州库欣原油库存(万桶)] 数据发布
+UID:40050c74-e5b5-45fd-b842-9920f86a21ad@4005.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T090000Z
+SUMMARY:📊[英国至12月24日LME铝合金库存变化值(吨)] 数据发布
+UID:048da15a-f0aa-4751-9a52-19022f1252ff@048d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 09:30\n事件: 09:30
+DURATION:PT30M
+DTSTART:20261227T013000Z
+SUMMARY:📢[] 09:30
+UID:db29c397-8212-4260-9a78-52c779acfd8e@db29.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME锡库存变化值(吨)] 数据发布
+UID:6cccccdb-cc83-486a-8add-e638ed1e00bf@6ccc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 23:30\n事件: 23:30
+DURATION:PT30M
+DTSTART:20261223T153000Z
+SUMMARY:📢[] 23:30
+UID:024ea289-6c73-4b75-90d1-7895a60c4470@024e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铝合金库存变化值(吨)\n------------------\n前值: 0\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME铝合金库存变化值(吨)] 数据发布
+UID:212a9d86-4baf-4e55-9330-01b17f4e6434@212a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月19日当周初请失业金人数(万人)\n------------------\n前值: 18.1\n预测: 19\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月19日当周初请失业金人数(万人)] 数据发布
+UID:0d0bc235-d970-49a9-b976-001d211c145c@0d0b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME铝合金库存变化值(吨)] 数据发布
+UID:b7cae545-f061-4b75-b01e-dda673568976@b7ca.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: 中国\n时间: 09:20\n事件: 今日有4000亿元1年期中期借贷便利（MLF）到期。
+DURATION:PT30M
+DTSTART:20261225T012000Z
+SUMMARY:📢[中国] 今日有4000亿元1年期中期借贷便利（MLF）到期。
+UID:d8aeabe6-0218-4d10-94b3-7a7e7b3ba756@d8ae.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME铜库存变化值(吨)] 数据发布
+UID:50a902a2-48a3-4ff9-bc0b-321ff8652f21@50a9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
+DURATION:PT30M
+DTSTART:20261228T090000Z
+SUMMARY:📢[] 17:00
+UID:ef01123d-09c2-4687-a734-3f685a067fac@ef01.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME锡库存变化值(吨)\n------------------\n前值: -140\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME锡库存变化值(吨)] 数据发布
+UID:b8ff08ec-2785-4ea6-843a-28f8ef298dfa@b8ff.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T090000Z
+SUMMARY:📊[英国至12月24日LME铝库存变化值(吨)] 数据发布
+UID:ae0ca4ff-6ec2-4c52-af57-d46fb7fb27cf@ae0c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME镍库存变化值(吨)\n------------------\n前值: -2976\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME镍库存变化值(吨)] 数据发布
+UID:074c7400-183a-4879-8f03-375bc0f45155@074c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度玉米出口净销售量(吨)\n------------------\n前值: 1020500\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月17日2026/2027市场年度玉米出口净销售量(吨)] 数据发布
+UID:8ea064d3-d19b-419e-a632-0f6d8438273d@8ea0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度大豆出口净销售量(吨)\n------------------\n前值: 1026500\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月17日2026/2027市场年度大豆出口净销售量(吨)] 数据发布
+UID:1cafd097-adde-463c-a41e-d11d7285d557@1caf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME铅库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME铅库存变化值(吨)] 数据发布
+UID:140393e6-4a87-4ed1-b312-5c3a7b93190e@1403.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)\n------------------\n前值: 556\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA蒸馏燃油产量引伸需求数据(万桶/日)] 数据发布
+UID:a862ce63-32cd-4568-ad0f-dd0f9c9ed02c@a862.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T090000Z
+SUMMARY:📊[英国至12月28日LME铝库存变化值(吨)] 数据发布
+UID:7efd4f28-68f7-4394-9667-30510804fd7c@7efd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T090000Z
+SUMMARY:📊[英国至12月28日LME镍库存变化值(吨)] 数据发布
+UID:15498a45-e58b-48a4-af9e-6e6fa1d6cfa8@1549.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA精炼油产量(万桶/日)\n------------------\n前值: 2.4\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA精炼油产量(万桶/日)] 数据发布
+UID:c6ea1f6a-0c00-40f3-bfae-47127d1baa70@c6ea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME锡库存变化值(吨)] 数据发布
+UID:0662ae21-50b5-4d99-a496-8dbea4992a8a@0662.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 02:00\n事件: 02:00
+DURATION:PT30M
+DTSTART:20261223T180000Z
+SUMMARY:📢[] 02:00
+UID:3872c08b-0eb9-471c-94b7-1ce98f84524b@3872.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API原油库存(万桶)\n------------------\n前值: -143.2\n预测: -26\n公布: 248.4
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API原油库存(万桶)] 数据发布
+UID:82d87b1a-2d86-4294-9938-932179617cab@82d8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 01:00\n事件: 01:00
+DURATION:PT30M
+DTSTART:20261223T170000Z
+SUMMARY:📢[] 01:00
+UID:e7382a16-a086-444e-812c-4f330829e3ae@e738.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铝库存变化值(吨)\n------------------\n前值: -375\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME铝库存变化值(吨)] 数据发布
+UID:d29c6818-ee34-4b24-adef-34ccccd9a43b@d29c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 23:30\n事件: 23:30
+DURATION:PT30M
+DTSTART:20261228T153000Z
+SUMMARY:📢[] 23:30
+UID:385b86ae-d15d-4db9-8301-b4a9b9774f7e@385b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国11月核心PCE物价指数年率\n------------------\n前值: 3.30%\n预测: 3.4%\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国11月核心PCE物价指数年率] 数据发布
+UID:452daf68-48a6-43e7-abab-674987711a1a@452d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA新配方汽油库存(万桶)\n------------------\n前值: 0.1\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA新配方汽油库存(万桶)] 数据发布
+UID:a8f78040-bbd1-45a1-ab66-80e0dadde766@a8f7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T090000Z
+SUMMARY:📊[英国至12月24日LME锌库存变化值(吨)] 数据发布
+UID:c20c6011-4677-4243-a05a-017b1e6f0ea0@c20c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月24日小麦出口检验量(吨)\n------------------\n前值: 431977\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T160000Z
+SUMMARY:📊[美国至12月24日小麦出口检验量(吨)] 数据发布
+UID:14c141c0-1578-4f0f-8db9-38f1e35a958f@14c1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 中国至12月28日钢银电商全国城市总库存量(万吨)\n------------------\n前值: 736.16\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261227T230000Z
+SUMMARY:📊[中国至12月28日钢银电商全国城市总库存量(万吨)] 数据发布
+UID:871d07f0-957f-4754-8359-458aa3757c47@871d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国第三季度实际个人消费支出季率终值\n------------------\n前值: 4.2%\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国第三季度实际个人消费支出季率终值] 数据发布
+UID:527bf05d-f842-454e-921e-aa56e5ccb514@527b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月28日LME锡库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T090000Z
+SUMMARY:📊[英国至12月28日LME锡库存变化值(吨)] 数据发布
+UID:cf175579-46d0-4cdb-a7ea-5b81fecfa994@cf17.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME镍库存变化值(吨)] 数据发布
+UID:1819540c-4a63-4214-8345-fde18a9d0132@1819.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 新加坡至12月23日当周中质馏分油库存(万桶)\n------------------\n前值: 889.7\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T080000Z
+SUMMARY:📊[新加坡至12月23日当周中质馏分油库存(万桶)] 数据发布
+UID:bc2aff35-ecb1-458a-99c6-d5d29af5c6ab@bc2a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月23日LME铜库存变化值(吨)\n------------------\n前值: 300\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T090000Z
+SUMMARY:📊[英国至12月23日LME铜库存变化值(吨)] 数据发布
+UID:719f2055-0150-4e8b-9b55-b94c7e65377b@719f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME锌库存变化值(吨)] 数据发布
+UID:5967930e-d2f3-465a-8580-2db2cbc75553@5967.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月24日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261224T090000Z
+SUMMARY:📊[英国至12月24日LME铜库存变化值(吨)] 数据发布
+UID:e012b47a-0f44-4183-ab1d-801bf9c3fdfb@e012.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME铝库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME铝库存变化值(吨)] 数据发布
+UID:4dc9049e-c123-4570-9531-705078245312@4dc9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 16:00\n事件: 16:00
+DURATION:PT30M
+DTSTART:20261224T080000Z
+SUMMARY:📢[] 16:00
+UID:59470478-36d1-4479-ac87-af0943db0340@5947.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: 中国\n时间: 09:20\n事件: 今日有4000亿元14天期逆回购到期。
+DURATION:PT30M
+DTSTART:20261229T012000Z
+SUMMARY:📢[中国] 今日有4000亿元14天期逆回购到期。
+UID:e2436f26-a4c0-470a-a307-75ea03439004@e243.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API投产原油量(万桶/日)\n------------------\n前值: -6.7\n预测: --\n公布: -6
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API投产原油量(万桶/日)] 数据发布
+UID:03242377-2600-42d7-a8ee-971a484a0a83@0324.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME锌库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME锌库存变化值(吨)] 数据发布
+UID:3a1000ed-5510-44ef-89d0-d1e0efd56be3@3a10.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
+DURATION:PT30M
+DTSTART:20261225T090000Z
+SUMMARY:📢[] 17:00
+UID:88f2d18e-7222-4e16-8cb1-fcd2fcd774e7@88f2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 中国11月今年迄今规模以上工业企业利润年率\n------------------\n前值: 16.00%\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261227T013000Z
+SUMMARY:📊[中国11月今年迄今规模以上工业企业利润年率] 数据发布
+UID:dea66645-e2f8-4356-808f-e41be19b28d7@dea6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月29日LME铝合金库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261229T090000Z
+SUMMARY:📊[英国至12月29日LME铝合金库存变化值(吨)] 数据发布
+UID:2f6f2a2f-9f99-4beb-9deb-9d5068277a52@2f6f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
+DURATION:PT30M
+DTSTART:20261223T090000Z
+SUMMARY:📢[] 17:00
+UID:155a3fff-e2c3-4f4c-9fcb-40d1ba5254e5@155a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度小麦出口净销售量(吨)\n------------------\n前值: 493900\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月17日2026/2027市场年度小麦出口净销售量(吨)] 数据发布
+UID:136b6121-f490-40bd-a84f-6667baac225a@136b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA精炼厂设备利用率\n------------------\n前值: 96.9%\n预测: 96.7%\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA精炼厂设备利用率] 数据发布
+UID:45573f04-5f6e-4664-9e52-20a656d1645c@4557.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA战略石油储备库存(万桶)\n------------------\n前值: -396.4\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA战略石油储备库存(万桶)] 数据发布
+UID:92fbf62e-1495-4726-968c-49bd0ca6f3c4@92fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 17:00\n事件: 17:00
+DURATION:PT30M
+DTSTART:20261224T090000Z
+SUMMARY:📢[] 17:00
+UID:64ad6db5-d1f4-4580-93d9-8653d4230aa7@64ad.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: \n时间: 05:30\n事件: 05:30
+DURATION:PT30M
+DTSTART:20261222T213000Z
+SUMMARY:📢[] 05:30
+UID:bb7a6a0e-a4fa-40a2-a694-97fc8fa33559@bb7a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME铜库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME铜库存变化值(吨)] 数据发布
+UID:ff58201c-000a-430b-9bdd-e1ffc99462d0@ff58.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国12月达拉斯联储商业活动指数\n------------------\n前值: 6.8\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261228T153000Z
+SUMMARY:📊[美国12月达拉斯联储商业活动指数] 数据发布
+UID:0b3b6ec3-cae3-4128-b7f5-0d4b469ae832@0b3b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月17日2026/2027市场年度棉花出口净销售量(包)\n------------------\n前值: 74800\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T133000Z
+SUMMARY:📊[美国至12月17日2026/2027市场年度棉花出口净销售量(包)] 数据发布
+UID:768c78a9-efcc-4d69-b7f3-d79fbecfb478@768c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周API成品油进口(万桶/日)\n------------------\n前值: -34.1\n预测: --\n公布: 24.6
+DURATION:PT15M
+DTSTART:20261222T213000Z
+SUMMARY:📊[美国至12月18日当周API成品油进口(万桶/日)] 数据发布
+UID:891e62f0-fc7c-41ff-88d2-b77d976f1a9a@891e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 英国至12月25日LME镍库存变化值(吨)\n------------------\n前值: --\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261225T090000Z
+SUMMARY:📊[英国至12月25日LME镍库存变化值(吨)] 数据发布
+UID:82c7af29-bb2d-4842-a71b-356628eab289@82c7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【经济数据】\n指标: 数据发布\n国家: 美国至12月18日当周EIA原油产量引伸需求数据(万桶/日)\n------------------\n前值: 1999.8\n预测: --\n公布: --
+DURATION:PT15M
+DTSTART:20261223T153000Z
+SUMMARY:📊[美国至12月18日当周EIA原油产量引伸需求数据(万桶/日)] 数据发布
+UID:b6a064b2-c0a4-44b9-8d1b-0ae347672199@b6a0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:【财经大事】\n国家: 美国\n时间: 04:30\n事件: CFTC公布半周度持仓报告。
+DURATION:PT30M
+DTSTART:20261223T203000Z
+SUMMARY:📢[美国] CFTC公布半周度持仓报告。
+UID:09bf47ac-42c1-452e-9483-7b0896ec8f1d@09bf.org
 END:VEVENT
 END:VCALENDAR
